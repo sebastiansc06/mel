@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Melina ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(180deg, #1c1f3a, #3b2f4a);
+      color: #f5f5f5;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 50px 20px;
+      max-width: 700px;
+      margin: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 2.6em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 400;
+      margin-bottom: 40px;
+      color: #ffd6e8;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 25px;
+      padding: 30px;
+      margin-bottom: 30px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 1.15em;
+      line-height: 1.7;
+    }
+
+    .heart {
+      font-size: 3em;
+      margin-bottom: 20px;
+      animation: latido 1.4s infinite;
+    }
+
+    @keyframes latido {
+      0% { transform: scale(1); }
+      30% { transform: scale(1.2); }
+      60% { transform: scale(1); }
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.95em;
+      opacity: 0.85;
+    }
+
+    /* 🌸 Flores flotando */
+    .flowers {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .flower {
+      position: absolute;
+      font-size: 1.8em;
+      opacity: 0.7;
+      animation: float linear infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🌸 Fondo de flores -->
+  <div class="flowers">
+    <div class="flower" style="left: 10%; animation-duration: 18s;">🌸</div>
+    <div class="flower" style="left: 25%; animation-duration: 22s;">🌷</div>
+    <div class="flower" style="left: 40%; animation-duration: 20s;">🌸</div>
+    <div class="flower" style="left: 55%; animation-duration: 24s;">🌼</div>
+    <div class="flower" style="left: 70%; animation-duration: 19s;">🌸</div>
+    <div class="flower" style="left: 85%; animation-duration: 26s;">🌷</div>
+  </div>
+
+  <div class="container">
+
+    <div class="heart">💙</div>
+
+    <h1>Feliz 14 de Febrero</h1>
+    <h2>Melina, con amor de Sebastián</h2>
+
+    <div class="card">
+      <p>
+        Melina,  
+        desde que llegaste a mi vida todo se volvió más suave,
+        como si el mundo tuviera colores nuevos.
+        Sos mi calma, mi magia diaria y mi lugar favorito.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        Nuestro amor se siente como un cuento:
+        un poco soñador como Studio Ghibli,
+        un poco eterno como en <em>El cadáver de la novia</em>.
+        Aunque el mundo sea raro o difícil,
+        elegirte siempre es fácil.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        No importa el tiempo, ni las dudas,
+        ni las vueltas de la vida.  
+        Mi corazón te elige hoy,
+        y te va a seguir eligiendo siempre 💕
+      </p>
+    </div>
+
+    <!-- Música -->
+    <div class="music">
+      <p>🎶 Para escuchar mientras leés</p>
+      <iframe width="100%" height="315"
+        src="https://www.youtube.com/embed/XpqqjU7u5Yc"
+        title="How Deep Is Your Love"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <footer>
+      Hecho con amor por Sebastián 💌  
+      Para Melina.
+    </footer>
+
+  </div>
+
+</body>
+</html>
